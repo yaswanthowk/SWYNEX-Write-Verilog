@@ -1,0 +1,8 @@
+# Synthesis check. Run from the repository folder:  yosys -q scripts/synth.ys
+read_verilog rtl/digital_controller.v
+hierarchy -check -top digital_controller
+synth -top digital_controller
+check -assert
+select -assert-none t:$_DLATCH_* t:$_DFF_* t:$_SDFF_* t:$_DFFE_*
+tee -o output/synthesis-report.txt stat
+write_verilog -noattr output/netlist.v

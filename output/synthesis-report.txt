@@ -1,0 +1,16 @@
+
+5. Printing statistics.
+
+=== digital_controller ===
+
+   Number of wires:                  7
+   Number of wire bits:              7
+   Number of public wires:           5
+   Number of public wire bits:       5
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  3
+     $_ANDNOT_                       2
+     $_NAND_                         1
+
